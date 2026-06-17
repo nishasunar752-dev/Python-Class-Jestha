@@ -1,0 +1,22 @@
+"""
+# Taking three numbers as input from the user
+
+num1=float(inPUT(("Enter first number:"))
+num2=Ffloat(input(("Enter second number:"))
+num3=float(input(("Enter third number:"))
+
+# Using if-elif-else to find the largest number+
+
+if num1 >= num2 and num1 >= num3:
+print("num1 is largest")
+elif num2 >= num1 and num2 >= num3:
+print("num2 is largest")
+else:
+print("num3 is largest")
+
+
+# Displying the largest number print(f" The largest number is:{largest"})
+
+
+"""
+

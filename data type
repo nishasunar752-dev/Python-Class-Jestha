@@ -1,0 +1,17 @@
+while True:
+        #print the user menu
+        print("\n--- Library Management System---")
+        print("1. Add Book")
+        print("2. View Book")
+        print("3. Search Book")
+        print("4. Exit")
+
+        choice = input("Enter your choice (1-4): ")
+# --- OPTION 4: EXIT ---
+
+elif choice == "4":
+print("Program Ended. goodbye!")
+break
+
+else:
+print("Invalid Choice! Please enter a number 1 and 4.")
